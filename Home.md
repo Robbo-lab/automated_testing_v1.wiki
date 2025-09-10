@@ -34,7 +34,7 @@ The repository uses a simple CI pipeline defined in `.github/workflows/python-ap
 
 *   Sets up a Python environment.
 *   Installs dependencies.
-*   Runs unit tests using `unittest`.
+*   Runs unit tests using `pytest`.
 
 This ensures that any changes pushed to the repository are automatically tested for correctness.
 
