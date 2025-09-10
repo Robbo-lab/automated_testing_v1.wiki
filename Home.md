@@ -81,7 +81,7 @@ $$3x - 1 + (1 + x)^2$$
 
 2.  Run tests locally:
     ```bash
-    python -m unittest test_functions.py
+    pytest
     ```
 
 3.  Push changes to trigger GitHub Actions.
